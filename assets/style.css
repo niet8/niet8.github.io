@@ -542,6 +542,25 @@ li { margin-bottom: 0.3rem; }
 }
 
 /* =============================================
+   LABORATORIOS — secondary page
+   ============================================= */
+.hero--page { padding-bottom: 3.5rem; }
+
+.lab-notice {
+  max-width: 44rem;
+  font-size: 0.88rem;
+  color: var(--text-muted);
+  padding: 1rem 1.25rem;
+  border-left: 3px solid var(--accent);
+  background: var(--surface);
+  border-radius: 0 var(--radius) var(--radius) 0;
+}
+
+.footer--slim { padding: 2rem 1.5rem; }
+.footer--slim .footer-copy { margin-top: 0; }
+.footer-copy a { color: inherit; border-bottom: 1px solid rgba(255, 255, 255, 0.4); }
+
+/* =============================================
    ANIMATIONS
    ============================================= */
 .reveal {
@@ -561,6 +580,7 @@ li { margin-bottom: 0.3rem; }
    ============================================= */
 @media (max-width: 760px) {
   .nav-name { display: none; }
+  .nav-page-link { display: none; } /* bar is full on mobile; footer links to it instead */
   .nav-right { gap: 0.75rem; }
   .nav-links { gap: 0.8rem; }
   .nav-links a { font-size: 0.75rem; }

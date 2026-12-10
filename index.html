@@ -38,6 +38,7 @@
           <li><a href="#education">Formación</a></li>
           <li><a href="#skills">Habilidades</a></li>
           <li><a href="#contact">Contacto</a></li>
+          <li class="nav-page-link"><a href="/laboratorios/">Laboratorios</a></li>
         </ul>
         <button class="theme-btn" id="themeBtn" aria-label="Cambiar modo claro/oscuro">
           <span class="theme-icon theme-icon--light" aria-hidden="true">
@@ -279,6 +280,7 @@
         </a>
         <a href="https://www.linkedin.com/in/ivannietoabarca/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
         <a href="https://github.com/niet8" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+        <a href="/laboratorios/">Laboratorios →</a>
       </div>
     </div>
     <p class="footer-copy">© 2026 Iván Nieto Abarca</p>
@@ -323,7 +325,7 @@
     }, { passive: true });
 
     // ── Active section in navbar ──────────────────────────────
-    const navLinks = [...document.querySelectorAll('.nav-links a')];
+    const navLinks = [...document.querySelectorAll('.nav-links a[href^="#"]')];
     const navSections = navLinks.map(a => document.querySelector(a.getAttribute('href')));
     let lockedId = null;
     let lockTimer;

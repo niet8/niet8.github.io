@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="es" data-theme="auto">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Laboratorios — Iván Nieto Abarca</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/assets/style.css">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="/assets/favicon-32.png" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
+  <meta name="description" content="Laboratorios de Iván Nieto Abarca: documentación paso a paso de máquinas vulnerables resueltas en entornos controlados, empezando por DockerLabs.">
+  <meta property="og:title" content="Laboratorios — Iván Nieto Abarca">
+  <meta property="og:description" content="Documentación paso a paso de máquinas vulnerables resueltas en entornos controlados, empezando por DockerLabs.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://niet8.github.io/laboratorios/">
+  <meta property="og:image" content="https://niet8.github.io/assets/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a class="nav-brand" href="/" aria-label="Volver al portfolio">
+        <span class="nav-mark" aria-hidden="true">IN</span>
+        <span class="nav-name">Iván Nieto</span>
+      </a>
+      <div class="nav-right">
+        <ul class="nav-links">
+          <li><a href="/">Portfolio</a></li>
+          <li><a href="/laboratorios/" class="active" aria-current="page">Laboratorios</a></li>
+        </ul>
+        <button class="theme-btn" id="themeBtn" aria-label="Cambiar modo claro/oscuro">
+          <span class="theme-icon theme-icon--light" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M8 11a3 3 0 1 1 0-6 3 3 0 0 1 0 6zm0 1a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM8 0a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 0zm0 13a.5.5 0 0 1 .5.5v2a.5.5 0 0 1-1 0v-2A.5.5 0 0 1 8 13zm8-5a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2a.5.5 0 0 1 .5.5zM3 8a.5.5 0 0 1-.5.5h-2a.5.5 0 0 1 0-1h2A.5.5 0 0 1 3 8zm10.657-5.657a.5.5 0 0 1 0 .707l-1.414 1.415a.5.5 0 1 1-.707-.708l1.414-1.414a.5.5 0 0 1 .707 0zm-9.193 9.193a.5.5 0 0 1 0 .707L3.050 13.657a.5.5 0 0 1-.707-.707l1.414-1.414a.5.5 0 0 1 .707 0zm9.193 2.121a.5.5 0 0 1-.707 0l-1.414-1.414a.5.5 0 0 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .707zM4.464 4.465a.5.5 0 0 1-.707 0L2.343 3.050a.5.5 0 1 1 .707-.707l1.414 1.414a.5.5 0 0 1 0 .708z"/></svg>
+          </span>
+          <span class="theme-icon theme-icon--dark" aria-hidden="true">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16"><path d="M6 .278a.768.768 0 0 1 .08.858 7.208 7.208 0 0 0-.878 3.460c0 4.021 3.278 7.277 7.318 7.277.527 0 1.040-.055 1.533-.16a.787.787 0 0 1 .81.316.733.733 0 0 1-.031.893A8.349 8.349 0 0 1 8.344 16C3.734 16 0 12.286 0 7.710 0 4.266 2.114 1.312 5.124.060A.752.752 0 0 1 6 .278z"/></svg>
+          </span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <header class="hero hero--page">
+    <div class="hero-inner">
+      <div class="hero-text">
+        <p class="hero-kicker">Ciberseguridad · Write-ups</p>
+        <h1>Laboratorios</h1>
+        <p class="hero-tagline">Documentación paso a paso de máquinas vulnerables que resuelvo en entornos controlados para practicar seguridad ofensiva.</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <section class="section reveal">
+        <h2 class="section-title"><span class="section-num">01</span>Qué encontrarás</h2>
+        <p class="about-text">Cada laboratorio es una máquina diseñada para ser vulnerada. En su write-up explico el proceso completo: desde el primer escaneo hasta conseguir acceso de administrador, con los comandos utilizados y el razonamiento detrás de cada paso.</p>
+      </section>
+
+      <section class="section reveal">
+        <h2 class="section-title"><span class="section-num">02</span>Categorías</h2>
+        <div class="entries">
+          <article class="entry entry--plain reveal">
+            <div class="entry-main">
+              <div class="entry-head">
+                <h3 class="entry-role">DockerLabs</h3>
+                <span class="entry-date">Próximamente</span>
+              </div>
+              <p class="entry-org"><a href="https://dockerlabs.es" target="_blank" rel="noopener noreferrer">dockerlabs.es ↗</a></p>
+              <ul>
+                <li>Máquinas vulnerables que se despliegan como contenedores Docker en local.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section reveal">
+        <p class="lab-notice">Todo el contenido tiene fines educativos y se realiza sobre máquinas creadas para ello. No apliques estas técnicas sobre sistemas sin autorización expresa de su propietario.</p>
+      </section>
+
+    </div>
+  </main>
+
+  <footer class="footer footer--slim">
+    <p class="footer-copy">© 2026 Iván Nieto Abarca · <a href="/">Volver al portfolio</a></p>
+  </footer>
+
+  <script>
+    // ── Theme toggle (same behaviour as the portfolio) ────────
+    const html = document.documentElement;
+    const themeBtn = document.getElementById('themeBtn');
+
+    function getSystemTheme() {
+      return window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+    }
+
+    function applyTheme(theme) {
+      const resolved = theme === 'auto' ? getSystemTheme() : theme;
+      html.setAttribute('data-theme', resolved);
+      localStorage.setItem('theme', theme);
+      themeBtn.setAttribute('aria-label',
+        resolved === 'dark' ? 'Cambiar a modo claro' : 'Cambiar a modo oscuro');
+    }
+
+    applyTheme(localStorage.getItem('theme') || 'auto');
+
+    themeBtn.addEventListener('click', () => {
+      const current = html.getAttribute('data-theme');
+      applyTheme(current === 'dark' ? 'light' : 'dark');
+    });
+
+    window.matchMedia('(prefers-color-scheme: dark)').addEventListener('change', () => {
+      if (!localStorage.getItem('theme') || localStorage.getItem('theme') === 'auto') {
+        applyTheme('auto');
+      }
+    });
+
+    // ── Navbar shadow on scroll ───────────────────────────────
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 20);
+    }, { passive: true });
+
+    // ── Reveal animations ─────────────────────────────────────
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+  </script>
+
+</body>
+</html>
